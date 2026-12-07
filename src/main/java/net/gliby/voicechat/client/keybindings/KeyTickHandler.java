@@ -3,8 +3,7 @@ package net.gliby.voicechat.client.keybindings;
 import net.gliby.voicechat.client.VoiceChatClient;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import cpw.mods.fml.common.gameevent.TickEvent;
-import cpw.mods.fml.common.gameevent.TickEvent.Type;
-import cpw.mods.fml.relauncher.Side;
+import cpw.mods.fml.common.gameevent.TickEvent.Phase;
 
 public class KeyTickHandler {
 	VoiceChatClient voiceChat;
@@ -14,11 +13,9 @@ public class KeyTickHandler {
 	}
 
 	@SubscribeEvent
-	public void tick(TickEvent event) {
-		if (event.type == Type.PLAYER) {
-			if (event.side == Side.CLIENT) {
-				voiceChat.keyManager.keyEvent(null);
-			}
+	public void tick(TickEvent.ClientTickEvent event) {
+		if (event.phase == Phase.END) {
+			voiceChat.keyManager.pollKeys();
 		}
 	}
 }
