@@ -1,3 +1,13 @@
+## 0.6.5b — version metadata fix
+
+- Generate the Forge annotation, runtime version and mcmod.info version from the same build version, including the X counter.
+- Preserve optional-client negotiation and existing packet formats.
+
+## 0.6.4b — optional clients
+
+- Allow clients without Gliby's to pass Forge mod negotiation when the server has it installed.
+- Java 8 production build checked; live joining without the mod remains to be tested.
+
 ## 0.6.3b — controls compatibility fix
 
 - Give Speak and Open Voice Chat Options unique translation keys and a dedicated

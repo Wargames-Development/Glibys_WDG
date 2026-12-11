@@ -26,7 +26,7 @@ import cpw.mods.fml.common.network.NetworkRegistry;
 import cpw.mods.fml.common.network.simpleimpl.SimpleNetworkWrapper;
 import cpw.mods.fml.relauncher.Side;
 
-@Mod(modid = VoiceChat.MOD_ID, name = "Gliby's Voice Chat Mod", version = VoiceChatServer.VERSION)
+@Mod(modid = VoiceChat.MOD_ID, name = "Gliby's Voice Chat Mod", version = VoiceChatServer.VERSION, acceptableRemoteVersions = "*")
 public class VoiceChat {
 
 	@Mod.Instance

@@ -34,7 +34,7 @@ import cpw.mods.fml.common.event.FMLServerStartedEvent;
 import cpw.mods.fml.common.event.FMLServerStartingEvent;
 
 public class VoiceChatServer {
-	public static final String VERSION = "0.6.1";
+	public static final String VERSION = "@GVC_VERSION@";
 	private static final String MC_VERSION = "1.7.10";
 	protected static final Logger LOGGER = LogManager.getLogger("Gliby's Voice Chat Mod");
 

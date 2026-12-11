@@ -19,8 +19,8 @@ Existing `options.txt` bindings named `Speak` and `Gliby's Options Menu` are rea
 when registering the renamed controls. A saved new binding takes priority,
 including an unbound value. Reset keeps the original V/Period defaults. Minecraft
 saves subsequent changes normally. The setup wizard displays the current binding.
-The runtime/protocol version remains unchanged; this is a compatible client
-controls correction.
+The packet protocol remains unchanged. Runtime and mod-list versions now follow
+the full WDG build version (current release: 0.6.5b).
 
 Local checks:
 

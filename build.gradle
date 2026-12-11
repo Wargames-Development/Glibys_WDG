@@ -1,5 +1,5 @@
 // Gliby's Voice Chat WDG — WGCore-aligned Forge 1.7.10 build.
-// Keep protocol/mod ID and upstream runtime version unchanged for compatibility.
+// Keep the mod ID and packet protocol unchanged; derive reported versions from build metadata.
 import java.util.Properties
 
 buildscript {
@@ -42,6 +42,8 @@ sourceCompatibility = targetCompatibility = '1.8'
 minecraft {
     version = forgeVersion
     runDir = 'eclipse'
+    replace '@GVC_VERSION@', modVersionString
+    replaceIn 'VoiceChatServer.java'
 }
 
 repositories {
@@ -63,7 +65,7 @@ processResources {
     inputs.property 'mcversion', mcVersion
     from(sourceSets.main.resources.srcDirs) {
         include 'mcmod.info'
-        expand([mcversion: mcVersion])
+        expand([mcversion: mcVersion, version: modVersionString])
     }
     from(sourceSets.main.resources.srcDirs) { exclude 'mcmod.info' }
 }
